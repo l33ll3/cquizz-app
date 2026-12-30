@@ -1,1 +1,0 @@
-import{Pt as e,h as t}from"./index-DImiEceg.js";var n=e(),r=({favori:e,nom:r=`Garder en favori`,onChanger:i})=>n.jsx(t,{icone:`favori`,nom:r,"aria-pressed":e,fond:e?`toi`:`surface`,onClick:()=>i(!e)});export{r as t};
