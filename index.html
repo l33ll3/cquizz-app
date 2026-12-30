@@ -6,14 +6,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#4A38FF" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#3728B8" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#4A38FF" data-pour="light" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#3728B8" data-pour="dark" media="(prefers-color-scheme: dark)">
+  <!-- L'apparence choisie dans les réglages, avant le premier dessin : sinon l'écran s'ouvrirait un instant dans l'autre (src/local/apparenceLocal.ts). -->
+  <script>document.documentElement.dataset.apparence = localStorage.getItem("cquizz-apparence") ?? "";</script>
   <meta name="apple-mobile-web-app-title" content="C'quizz">
   <link rel="icon" type="image/svg+xml" href="/cquizz-app/icone-claire.svg" media="(prefers-color-scheme: light)">
   <link rel="icon" type="image/svg+xml" href="/cquizz-app/icone-sombre.svg" media="(prefers-color-scheme: dark)">
   <link rel="apple-touch-icon" href="/cquizz-app/icone-iphone.png">
-  <script type="module" crossorigin src="/cquizz-app/assets/index-jnaNyPhF.js"></script>
-  <link rel="stylesheet" crossorigin href="/cquizz-app/assets/index-b5H9ndt-.css">
+  <script type="module" crossorigin src="/cquizz-app/assets/index-CKaqphjh.js"></script>
+  <link rel="stylesheet" crossorigin href="/cquizz-app/assets/index-B8FxuzbH.css">
 <link rel="manifest" href="/cquizz-app/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/cquizz-app/registerSW.js" defer></script></head>
 <body>
   <div id="app"></div>

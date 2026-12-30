@@ -1,1 +1,0 @@
-import{bt as e,l as t,vt as n}from"./index-jnaNyPhF.js";var r={retour:`_retour_10l05_1`},i=e(),a=({vers:e,nom:a})=>i.jsx(`a`,{href:e,className:r.retour,"aria-label":a,onClick:n=>{n.metaKey||n.ctrlKey||n.shiftKey||(n.preventDefault(),t(e))},children:i.jsx(n,{nom:`retour`})});export{a as t};
