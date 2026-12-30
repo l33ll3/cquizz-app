@@ -1,0 +1,1 @@
+import{v as e,zt as t}from"./index-zkljfT-A.js";var n=t(),r=({favori:t,nom:r=`Garder en favori`,onChanger:i})=>n.jsx(e,{icone:`favori`,nom:r,"aria-pressed":t,fond:t?`toi`:`surface`,onClick:()=>i(!t)});export{r as t};
