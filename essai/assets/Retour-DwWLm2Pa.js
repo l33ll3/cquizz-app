@@ -1,0 +1,1 @@
+import{St as e,d as t,wt as n}from"./index-zullKngI.js";var r={retour:`_retour_10l05_1`},i=n(),a=({vers:n,nom:a})=>i.jsx(`a`,{href:n,className:r.retour,"aria-label":a,onClick:e=>{e.metaKey||e.ctrlKey||e.shiftKey||(e.preventDefault(),t(n))},children:i.jsx(e,{nom:`retour`})});export{a as t};
